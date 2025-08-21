@@ -37,7 +37,7 @@ body {
 }
 
 .logo {
-    height: 100px;
+    height: 80px; /* Yeni logo boyutu */
 }
 
 .navbar ul {
@@ -65,11 +65,12 @@ body {
 
 .header-icons {
     font-size: 1.2rem;
+    display: flex; /* İkonlar için düzen */
+    gap: 15px; /* İkonlar arasına boşluk */
 }
 
 .header-icons i {
     cursor: pointer;
-    margin-left: 15px;
 }
 
 /* Mobil görünüm için menü butonu */
@@ -81,7 +82,7 @@ body {
 .hero-banner {
     position: relative;
     height: 80vh;
-    overflow: hidden; /* Taşmaları gizle */
+    overflow: hidden;
 }
 
 .slideshow {
@@ -126,7 +127,7 @@ body {
     transform: translate(-50%, -50%);
     text-align: center;
     color: var(--white-color);
-    z-index: 10; /* İçeriği en öne getir */
+    z-index: 10;
 }
 
 .hero-content h1 {
@@ -365,4 +366,93 @@ body {
 
 .contact-form button:hover {
     background: #006666;
+}
+
+/* Mobil Uyumlu Tasarım (Responsive Design) */
+/* Ekran genişliği 768 pikselden küçük olduğunda uygulanacak kurallar */
+@media (max-width: 768px) {
+    /* Genel ayarlar */
+    .container {
+        padding: 0 15px; /* Yan boşlukları azalt */
+    }
+
+    /* Üst menü */
+    .header .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .logo {
+        height: 60px; /* Mobil cihazda logo boyutu */
+        margin-bottom: 10px;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        margin-top: 15px;
+        text-align: center; /* Menü elemanlarını ortala */
+    }
+
+    .navbar ul li {
+        margin: 5px 0;
+    }
+
+    .navbar ul li a {
+        font-size: 1.1rem; /* Okunurluğu artırmak için yazı boyutunu artır */
+    }
+
+    /* İkonlar */
+    .header-icons {
+        margin-top: 10px;
+        display: flex;
+        gap: 20px; /* İkonlar arasına boşluk ekle */
+    }
+    
+    /* Banner */
+    .hero-banner {
+        height: 60vh; /* Mobil cihazda banner yüksekliğini azalt */
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+        letter-spacing: 2px;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    
+    /* Ürünler Bölümü */
+    .products-section {
+        padding: 40px 0;
+    }
+
+    .products-section h2 {
+        font-size: 2rem;
+        margin-bottom: 20px;
+    }
+
+    .product-card {
+        margin-bottom: 20px; /* Kartlar arasına boşluk ekle */
+    }
+
+    /* Footer */
+    .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-section {
+        text-align: center;
+        margin: 10px 0;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+    }
 }
